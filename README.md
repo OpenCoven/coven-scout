@@ -1,5 +1,7 @@
 # coven-scout
 
+<img src="https://raw.githubusercontent.com/OpenCoven/.github/93d44fab673718401cf8374d1a579813c163db1b/profile/assets/readme-kit/runtime.svg" width="100%" alt="" />
+
 > A fast, safe MCP server for filesystem and web operations — built for the Coven ecosystem
 
 `coven-scout` is a [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server written in Rust that gives AI agents sandboxed, structured access to the local filesystem and web resources. It ships as a **single static binary** with no runtime dependencies.
